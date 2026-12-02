@@ -1,25 +1,22 @@
 # Malex TV Catalog
 
-Public JSON feed consumed by Malex Launcher from `catalog.json` on the `main` branch.
+`catalog.json` contiene las fichas que muestra Malex Launcher.
 
-## Add or update an app
+## Agregar o reemplazar una aplicación
 
-1. Open `catalog.json` and edit the `apps` list.
-2. Add one object per app using the fields below.
-3. Set `updatedAt` to the current UTC time in ISO 8601 format.
-4. Commit the change to `main`. Malex fetches the latest feed when the Catalog section opens; use **Actualizar** to retry manually.
-
-Only list apps and download sources that you are authorized to distribute or promote. `sourceUrl` must be an HTTPS source URL. Do not upload APK files, passwords, tokens, or other credentials here.
+1. Abre `catalog.json` y pulsa **Edit this file** (el lápiz).
+2. Agrega o reemplaza objetos dentro de la lista. Cada ficha necesita solo estos tres campos:
 
 ```json
 {
-  "id": "unique-app-id",
-  "name": "Application name",
-  "category": "Category",
-  "description": "Short description",
-  "downloadCode": "DOWNLOAD_CODE",
-  "sourceUrl": "https://official-source.example/app"
+  "name": "Nombre de la aplicación",
+  "description": "Una descripción breve",
+  "code": "CODIGO_DE_DESCARGA"
 }
 ```
 
-Malex can copy `downloadCode` and open Saltamontes Downloader, but Saltamontes does not expose a confirmed public mechanism for Malex to prefill the code automatically.
+3. Si agregas varias fichas, sepáralas con una coma. Mantén las comillas y las llaves.
+4. Pulsa **Commit changes** para guardar en `main`.
+5. En Malex, abre **Catálogo** y pulsa **Actualizar**.
+
+Los dos elementos actuales son ejemplos ficticios: sus códigos DEMO no descargan nada. Reemplázalos por aplicaciones y códigos de fuentes oficiales o que tengas autorización para distribuir. Escribe los códigos como texto entre comillas.
