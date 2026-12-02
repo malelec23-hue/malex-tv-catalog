@@ -1,22 +1,12 @@
-{
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-02T03:00:07Z",
-  "apps": [
-    {
-      "id": "InforTV",
-      "name": "InforTV",
-      "category": "Canales",
-      "description": "Fuentes libres y legales.",
-      "downloadCode": "5885233",
-      "sourceUrl":
-    },
-    {
-      "id": "demo-app-02",
-      "name": "Aplicación de prueba Beta (DEMO)",
-      "category": "Demostración",
-      "description": "Segunda ficha de ejemplo. Su código y su fuente son ficticios y no permiten descargar nada.",
-      "downloadCode": "DEMO-0002",
-      "sourceUrl": "https://demo.example/app-02"
-    }
-  ]
-}
+[
+  {
+    "name": "Aplicación de prueba Alfa (DEMO)",
+    "description": "Ficha ficticia para aprender el formato. No es una aplicación real.",
+    "code": "DEMO-0001"
+  },
+  {
+    "name": "Aplicación de prueba Beta (DEMO)",
+    "description": "Segunda ficha de ejemplo. Reemplaza estos datos antes de usarla.",
+    "code": "DEMO-0002"
+  }
+]
