@@ -19,4 +19,4 @@
 4. Pulsa **Commit changes** para guardar en `main`.
 5. En Malex, abre **Catálogo** y pulsa **Actualizar**.
 
-Al tocar **Descargar**, Malex resuelve automáticamente el código mediante `https://aftv.news/<código>` y descarga desde el destino HTTPS que publica AFTVnews. Los códigos de ejemplo actuales son ficticios y no existen. Enlaces que llevan a páginas intermedias de hosting pueden requerir interacción manual; Android siempre solicita confirmación para instalar un APK.
+Al elegir **Descargar**, Malex resuelve el código con `https://aftv.news/<código>` y abre el destino en su navegador integrado. En MediaFire se pulsa automáticamente el botón estándar de descarga; en otros sitios se puede navegar con el control remoto. Android sigue pidiendo confirmación para instalar el APK.
