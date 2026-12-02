@@ -3,12 +3,12 @@
   "updatedAt": "2026-12-02T03:00:07Z",
   "apps": [
     {
-      "id": "demo-app-01",
-      "name": "Aplicación de prueba Alfa (DEMO)",
-      "category": "Demostración",
-      "description": "Ficha ficticia para aprender el formato. No es una aplicación real; reemplaza estos datos antes de usarla.",
-      "downloadCode": "DEMO-0001",
-      "sourceUrl": "https://demo.example/app-01"
+      "id": "InforTV",
+      "name": "InforTV",
+      "category": "Canales",
+      "description": "Fuentes libres y legales.",
+      "downloadCode": "5885233",
+      "sourceUrl":
     },
     {
       "id": "demo-app-02",
