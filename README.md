@@ -1,6 +1,6 @@
 # Malex TV Catalog
 
-`catalog.json` contiene las fichas que muestra Malex Launcher. Cada objeto lleva solo el nombre, una descripción breve y el código numérico oficial de AFTVnews.
+`catalog.json` contiene las fichas que muestra Malex Launcher. Cada objeto lleva el nombre, el código numérico oficial de AFTVnews y, si quieres, una descripción breve.
 
 ## Agregar o reemplazar una aplicación
 
@@ -10,10 +10,12 @@
 ```json
 {
   "name": "Nombre de la aplicación",
-  "description": "Descripción breve",
+  "description": "Descripción breve (opcional)",
   "code": "12345"
 }
 ```
+
+También puedes omitir `description` o dejarla vacía. El nombre y el código sí son obligatorios.
 
 3. Si agregas varias fichas, sepáralas con una coma. Mantén las comillas y las llaves.
 4. Pulsa **Commit changes** para guardar en `main`.
