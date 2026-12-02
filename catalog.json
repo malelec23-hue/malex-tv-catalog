@@ -1,12 +1,12 @@
 [
   {
-    "name": "XTREME TV",
-    "description": "Canales en vivo.",
-    "code": "2440732"
+    "name": "Aplicación de prueba Alfa (DEMO)",
+    "description": "Ficha ficticia para aprender el formato. No es una aplicación real.",
+    "code": "900001"
   },
   {
     "name": "Aplicación de prueba Beta (DEMO)",
     "description": "Segunda ficha de ejemplo. Reemplaza estos datos antes de usarla.",
-    "code": "DEMO-0002"
+    "code": "900002"
   }
 ]
