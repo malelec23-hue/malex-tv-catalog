@@ -32,7 +32,8 @@
   {
     "name": "Metrolist",
     "description": "Entretenimiento",
-    "code": "3504583"
+    "code": "3504583",
+    "downloadUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-with-Google-Cast.apk"
   },
   {
   "name": "Proton VPN",
