@@ -1,29 +1,29 @@
 [
   {
     "name": "Xuper NF 4.99.20",
-    "description": "Peliculas, series y canales en vivo",
+    "description": "Peliculas, series y canales en vivo (con VPN)",
     "code": "8493022"
   },
   {
     "name": "XuperTV NF v4.35.2",
-    "description": "Peliculas, series y canales en vivo",
+    "description": "Peliculas, series y canales en vivo (con VPN)",
     "code": "7355526"
   },
   {
     "name": "XUPER HYDRA + FLOW",
-    "description": "Peliculas, series y canales en vivo",
+    "description": "Peliculas, series y canales en vivo (sin VPN)",
     "code": "2151344",
     "downloadUrl": "https://download2437.mediafire.com/eqxdbwnfuuugHsX0CmvZ75_3L8-yn9gADLi22S0IZ32cztyJnw7zS3V8zxgQ80KyrVv8voXOYH6rkGSef8EG5spcX8qUJOP_rOW1VTBwfx8DMsYdmVrq-bKTIlcsaNEGRNnGxsDXKO76ovY3b1wAN_bNC9_Pb6jPItEvG3iS_tocytBD/uc7rtovlosg3prd/XuperHydraTL-Flow.apk"
   },
   {
     "name": "XUPER HYDRA TV v5.20",
-    "description": "Peliculas, series y canales en vivo",
+    "description": "Peliculas, series y canales en vivo (sin VPN)",
     "code": "9167170",
     "downloadUrl": "https://pub-18bb7fd631d446cc95586957fdb2b1f5.r2.dev/Xuper_Hydra_TV_520_Aegis.apk"
   },
   {
   "name": "XUPER MOD 5.2.0 Focuz",
-  "description": "Peliculas, series y canales en vivo",
+  "description": "Peliculas, series y canales en vivo (sin VPN)",
   "code": "1952458",
   "downloadUrl": "https://download2437.mediafire.com/h4s3forilv3gSbXB5Xk1OxQ1Hb642fIykQzhaQRR35ENktBS4RIvM_X8rlStorvtqJjCRlQm7gDE7A8citR9pHePP3HNKxAYO7pGqSX8ld2fHnMiZLxoqEnCTeJNxazmgE7I5enSgt5AzIUO_XcRmBF_rzLUJ_tFRBs2901DsHx_HHHl/8yop9hb6svf1oae/XuperFCZ-5.2.0.apk"
   },
@@ -59,9 +59,26 @@
   },
   {
     "name": "Metrolist",
-    "description": "Entretenimiento",
+    "description": "Musica",
     "code": "3504583",
     "downloadUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-with-Google-Cast.apk"
+  },
+  {
+  "name": "Tizen Tube",
+  "description": "Musica y videos (YouTube)",
+  "code": "6366500"
+  },
+  {
+  "name": "RBLive77",
+  "description": "Deportes en vivo",
+  "code": "8428312",
+  "downloadUrl": "https://download2358.mediafire.com/ougkvs32rtxgZRi_tlB2SgMCBflwsCtzYPn4pyBxr0xCV9awrRgLFRf0zW9YtzAddQtiQ6947gqUBG_roT2OCrSREQPyA6WHQZgbZjP8w9Cyf1EbBpsugr9oDEVJ4doL_RWSuWBblTXldYTuHR5JYH3opcUQKyTRI3yTRXBSfIt2tiig/1ps3hkot2lhj50f/RBLive77.apk"
+  },
+  {
+  "name": "AK47",
+  "description": "Deportes en vivo",
+  "code": "9885510",
+  "downloadUrl": "https://download2392.mediafire.com/yrl9k74tv8lghjR5cFmU2E1P-6uK53Qenww6jyUW6U1kw4rJJbR1K3gPuTA6wMBWoXJGJ8DkY4ywXxksZRaJASnsBtfoTsmU-Sp-AOLSkpwqJAC-3sseW4EngIr79vqhDG1Zx2SARIM2Pz_ja8f38qGd9d7mQwkBjo7jUgbuA2yul0PG/h8wuf240gtp11e4/AK47Sports.apk"
   },
   {
   "name": "Saltamontes Downloader",
@@ -81,3 +98,4 @@
   "code": "8642422"
 }
 ]
+
