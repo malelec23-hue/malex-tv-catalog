@@ -80,9 +80,10 @@
     "downloadUrl": "https://www.mediafire.com/file/bo76n504nl742mw/ModoCine-18.8-ModByNF.apk/file"
   },
   {
-    "name": "CLIPBOX VIP",
+    "name": "CLIPBOX (original)",
     "description": "Películas y series",
-    "code": "4264536"
+    "code": "2799456",
+    "downloadUrl": "https://www.mediafire.com/file/4emw7jbr1oijw21/clipbox.apk/file"
   },
   {
     "name": "CineHax",
@@ -96,14 +97,20 @@
   },
   {
     "name": "Metrolist",
-    "description": "Musica",
+    "description": "Música",
     "code": "3504583",
     "downloadUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-with-Google-Cast.apk"
   },
   {
     "name": "Tizen Tube",
-    "description": "Musica y videos (YouTube)",
+    "description": "Música y videos (YouTube)",
     "code": "6366500"
+  },
+  {
+    "name": "SmarTube",
+    "description": "Música y videos (YouTube)",
+    "code": "28544",
+    "downloadUrl": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk"
   },
   {
     "name": "RBLive77",
@@ -116,6 +123,12 @@
     "description": "Deportes en vivo",
     "code": "9885510",
     "downloadUrl": "https://www.mediafire.com/file/h8wuf240gtp11e4/AK47Sports.apk/file"
+  },
+  {
+    "name": "XSPORT (x1x)",
+    "description": "Deportes en vivo",
+    "code": "3848641",
+    "downloadUrl": "https://www.mediafire.com/file/0de3gpd43b00c7e/X-Sports.apk/file"
   },
   {
     "name": "FutvolTotal",
