@@ -3,49 +3,57 @@
     "name": "XUPER HYDRA + FLOW",
     "description": "Peliculas, series y canales en vivo (sin VPN)",
     "code": "2151344",
-    "downloadUrl": "https://www.mediafire.com/file/uc7rtovlosg3prd/XuperHydraTL-Flow.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/uc7rtovlosg3prd/XuperHydraTL-Flow.apk/file",
+    "packageName": "com.netxxus.vip"
   },
   {
     "name": "XUPER HYDRA TV v5.20",
     "description": "Peliculas, series y canales en vivo (sin VPN)",
     "code": "1112781",
-    "downloadUrl": "https://pub-18bb7fd631d446cc95586957fdb2b1f5.r2.dev/Xuper-Hydra-520-TvBox.apk"
+    "downloadUrl": "https://pub-18bb7fd631d446cc95586957fdb2b1f5.r2.dev/Xuper-Hydra-520-TvBox.apk",
+    "packageName": "com.netxxus.hydra"
   },
   {
     "name": "Xuper NF 4.99.20",
     "description": "Peliculas, series y canales en vivo (con VPN)",
-    "code": "8493022"
+    "code": "8493022",
+    "packageName": "com.android.mgstvNF404"
   },
   {
     "name": "XuperTV NF v4.35.2",
     "description": "Películas, series y canales en vivo (con VPN)",
     "code": "7355526",
-    "downloadUrl": "https://www.mediafire.com/file_premium/g6us5j1psblv9gt/Xuper_Tv_NF_4.35.2-Temporal.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file_premium/g6us5j1psblv9gt/Xuper_Tv_NF_4.35.2-Temporal.apk/file",
+    "packageName": "com.android.mgstxNF"
   },
   {
     "name": "XUPER MOD 5.2.0 Focuz",
     "description": "Películas, series y canales en vivo (sin VPN)",
     "code": "8539261",
-    "downloadUrl": "https://www.mediafire.com/file/hjlj25veo4q5kpu/XuperFCZ-5.2.0v3.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/hjlj25veo4q5kpu/XuperFCZ-5.2.0v3.apk/file",
+    "packageName": "com.fczx.xuper"
   },
   {
     "name": "Xuper GM",
     "description": "Películas, series y canales en vivo (sin VPN)",
     "code": "7733670",
     "downloadUrl": "https://www.mediafire.com/file/sblkgmgcug3zcsh/Xuper_Tv_GM_v2.3.apk/file",
-    "updatedAt": "2026-12-09T18:46:12.477Z"
+    "updatedAt": "2026-12-09T18:46:12.477Z",
+    "packageName": "com.gm.xupertv"
   },
   {
     "name": "Play TV Premium",
     "description": "Canales en vivo",
     "code": "5440105",
-    "downloadUrl": "https://www.mediafire.com/file/x1qpj7yh2hrzfds/PlayTV+Premium_NICO17.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/x1qpj7yh2hrzfds/PlayTV+Premium_NICO17.apk/file",
+    "packageName": "com.playtv.premium"
   },
   {
     "name": "Xtreme TV",
     "description": "Canales en vivo",
     "code": "4958516",
-    "downloadUrl": "https://github.com/xtremetvarg/app/releases/download/40.9/XTREMETV.apk"
+    "downloadUrl": "https://github.com/xtremetvarg/app/releases/download/40.9/XTREMETV.apk",
+    "packageName": "com.xtreme.tv"
   },
   {
     "name": "Punto play Plus",
@@ -55,93 +63,109 @@
   {
     "name": "GOPLUSTV VIP v4.5.0 — ModByNF",
     "description": "Películas, series y canales en vivo",
-    "code": "7022671"
+    "code": "7022671",
+    "packageName": "com.golite.gnulatv"
   },
   {
     "name": "KAWAI ANIME",
     "description": "Animé",
-    "code": "8748134"
+    "code": "8748134",
+    "packageName": "com.darkdeveloper.kawaiianimes"
   },
   {
     "name": "BIXPLUS TV",
     "description": "Películas, series y canales en vivo",
     "code": "1422522",
-    "downloadUrl": "https://www.mediafire.com/file/t4krom4tdtgzvy4/BIXPLUS_V2.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/t4krom4tdtgzvy4/BIXPLUS_V2.apk/file",
+    "packageName": "com.bixmax.x1x"
   },
   {
     "name": "Moviebox NF",
     "description": "Películas y series",
     "code": "7109960",
-    "downloadUrl": "https://www.mediafire.com/file/57gygljd9yf65tc/MovieBoxTV-Premium-ModByNF.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/57gygljd9yf65tc/MovieBoxTV-Premium-ModByNF.apk/file",
+    "packageName": "com.community.mbox.tvN0F4C3"
   },
   {
     "name": "ModoCine NF",
     "description": "Películas y series",
     "code": "6959698",
-    "downloadUrl": "https://www.mediafire.com/file/bo76n504nl742mw/ModoCine-18.8-ModByNF.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/bo76n504nl742mw/ModoCine-18.8-ModByNF.apk/file",
+    "packageName": "com.modocine"
   },
   {
     "name": "CLIPBOX (original)",
     "description": "Películas y series",
     "code": "2799456",
-    "downloadUrl": "https://www.mediafire.com/file/4emw7jbr1oijw21/clipbox.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/4emw7jbr1oijw21/clipbox.apk/file",
+    "packageName": "org.clipbox.player"
   },
   {
     "name": "CineHax",
     "description": "Series y peliculas",
-    "code": "2811358"
+    "code": "2811358",
+    "packageName": "com.cinehax"
   },
   {
     "name": "Film plus",
     "description": "Peliculas y series",
-    "code": "4226987"
+    "code": "4226987",
+    "packageName": "com.dpsteam.filmplus"
   },
   {
     "name": "Metrolist",
     "description": "Música",
     "code": "3504583",
-    "downloadUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-with-Google-Cast.apk"
+    "downloadUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/Metrolist-with-Google-Cast.apk",
+    "packageName": "com.metrolist.music"
   },
   {
     "name": "Tizen Tube",
     "description": "Música y videos (YouTube)",
-    "code": "6366500"
+    "code": "6366500",
+    "packageName": "io.gh.reisxd.tizentube.cobalt"
   },
   {
     "name": "SmarTube",
     "description": "Música y videos (YouTube)",
     "code": "28544",
-    "downloadUrl": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk"
+    "downloadUrl": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
+    "packageName": "org.smarttube.stable"
   },
   {
     "name": "RBLive77",
     "description": "Deportes en vivo",
     "code": "8428312",
-    "downloadUrl": "https://www.mediafire.com/file/1ps3hkot2lhj50f/RBLive77.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/1ps3hkot2lhj50f/RBLive77.apk/file",
+    "packageName": "com.rblive77.app"
   },
   {
     "name": "AK47",
     "description": "Deportes en vivo",
     "code": "9885510",
-    "downloadUrl": "https://www.mediafire.com/file/h8wuf240gtp11e4/AK47Sports.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/h8wuf240gtp11e4/AK47Sports.apk/file",
+    "packageName": "app.aksports.live"
   },
   {
     "name": "XSPORT (x1x)",
     "description": "Deportes en vivo",
     "code": "3848641",
-    "downloadUrl": "https://www.mediafire.com/file/0de3gpd43b00c7e/X-Sports.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/0de3gpd43b00c7e/X-Sports.apk/file",
+    "packageName": "tv.xsports.x1x"
   },
   {
     "name": "FutvolTotal",
     "description": "fútbol premium, películas y series online",
     "code": "4513461",
-    "downloadUrl": "https://api.qorvane.co.uk/FutbolTotal.apk"
+    "downloadUrl": "https://api.qorvane.co.uk/FutbolTotal.apk",
+    "packageName": "com.byrafael.streamapp"
   },
   {
     "name": "Saltamontes Downloader",
     "description": "Descargador de contenido",
     "code": "3571371",
-    "downloadUrl": "https://www.mediafire.com/file/e63q5s0ebzpvpti/Saltamontes+Downloader+1.3.1.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/e63q5s0ebzpvpti/Saltamontes+Downloader+1.3.1.apk/file",
+    "packageName": "com.saltamontes.downloader"
   },
   {
     "name": "Saltamontes_Ghost",
@@ -159,11 +183,13 @@
     "name": "Saltamontes VPN lite",
     "description": "VPN para proteger tu privacidad y seguridad en línea",
     "code": "3571371",
-    "downloadUrl": "https://www.mediafire.com/file/g5p3evauih98iv5/Saltamontes_VPN_Lite_2.0.2.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/g5p3evauih98iv5/Saltamontes_VPN_Lite_2.0.2.apk/file",
+    "packageName": "com.saltamonteslite.app"
   },
   {
     "name": "Proton VPN",
     "description": "Herramienta para proteger tu privacidad y seguridad en línea",
-    "code": "8642422"
+    "code": "8642422",
+    "packageName": "ch.protonvpn.android"
   }
 ]
