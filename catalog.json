@@ -8,16 +8,25 @@
   },
   {
     "name": "XUPER HYDRA TV v5.20",
-    "description": "Peliculas, series y canales en vivo (sin VPN)",
+    "description": "Películas, series y canales en vivo (sin VPN)",
     "code": "1112781",
     "downloadUrl": "https://pub-18bb7fd631d446cc95586957fdb2b1f5.r2.dev/Xuper-Hydra-520-TvBox.apk",
     "packageName": "com.netxxus.hydra"
   },
   {
+    "name": "XUPER HYDRA 4.99.20",
+    "description": "Películas, series y canales en vivo (sin VPN)",
+    "code": "7733094",
+    "downloadUrl": "https://pub-26305b8242c14c70b4d6b35217d9b977.r2.dev/NX-Xuper-Hydra-4.99.20-Account-protected.apk",
+    "updatedAt": "2026-12-12T01:26:57.543Z"
+  },
+  {
     "name": "Xuper NF 4.99.20",
     "description": "Peliculas, series y canales en vivo (con VPN)",
     "code": "8493022",
-    "packageName": "com.android.mgstvNF404"
+    "downloadUrl": "https://www.mediafire.com/file/r9manv3hi3e50bg/Xuper-Tv-NF-4.99.20-ModByNF.apk/file",
+    "packageName": "com.android.mgstvNF404",
+    "updatedAt": "2026-12-12T01:28:29.517Z"
   },
   {
     "name": "XuperTV NF v4.35.2",
@@ -38,8 +47,8 @@
     "description": "Películas, series y canales en vivo (sin VPN)",
     "code": "7733670",
     "downloadUrl": "https://www.mediafire.com/file/sblkgmgcug3zcsh/Xuper_Tv_GM_v2.3.apk/file",
-    "updatedAt": "2026-12-09T18:46:12.477Z",
-    "packageName": "com.gm.xupertv"
+    "packageName": "com.gm.xupertv",
+    "updatedAt": "2026-12-09T18:46:12.477Z"
   },
   {
     "name": "Play TV Premium",
@@ -61,10 +70,11 @@
     "code": "5022654"
   },
   {
-    "name": "GOPLUSTV VIP v4.5.0 — ModByNF",
+    "name": "GOPLUSTV VIP v4.7.0",
     "description": "Películas, series y canales en vivo",
-    "code": "7022671",
-    "packageName": "com.golite.gnulatv"
+    "code": "8700760",
+    "downloadUrl": "https://www.mediafire.com/file/4rig6xg2d0vj4wi/GoPlusTV+-4.7.0-Vip-ModByNF.apk/file",
+    "updatedAt": "2026-12-12T01:30:32.617Z"
   },
   {
     "name": "KAWAI ANIME",
@@ -111,6 +121,13 @@
     "description": "Peliculas y series",
     "code": "4226987",
     "packageName": "com.dpsteam.filmplus"
+  },
+  {
+    "name": "Kino TV",
+    "description": "Todo lo que te gusta en un solo lugar",
+    "code": "7702264",
+    "downloadUrl": "https://github.com/kinotvapp/kino-light/releases/latest/download/kino.apk",
+    "updatedAt": "2026-12-12T01:35:14.563Z"
   },
   {
     "name": "Metrolist",
@@ -174,18 +191,18 @@
     "description": "VPN silencioso programable por app",
     "code": "3571371",
     "downloadUrl": "https://www.mediafire.com/file/kw3bnl5zuvqfl4n/Saltamontes_Ghost_1.0_beta_4.apk/file",
+    "packageName": "com.saltamontes.ghost",
     "id": "saltamontes-ghost",
-    "codeIsFolder": true,
-    "packageName": "com.saltamontes.ghost"
+    "codeIsFolder": true
   },
   {
     "name": "Saltamontes VPN",
     "description": "VPN para proteger tu privacidad y seguridad en línea",
     "code": "3571371",
     "downloadUrl": "https://www.mediafire.com/file/auvu0kh2inntl48/Saltamontes_VPN_1.9.3.apk/file",
+    "packageName": "com.saltamontes.app",
     "id": "saltamontes-vpn",
-    "codeIsFolder": true,
-    "packageName": "com.saltamontes.app"
+    "codeIsFolder": true
   },
   {
     "name": "Saltamontes VPN lite",
