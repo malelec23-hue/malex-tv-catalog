@@ -181,10 +181,7 @@
     "name": "Saltamontes Downloader",
     "description": "Descargador de contenido",
     "code": "3571371",
-    "downloadUrl": "https://www.mediafire.com/file/n583fc0fxsbt1c4/Saltamontes_Downloader_1.3.2.apk/file",
-    "packageName": "com.saltamontes.downloader",
-    "id": "saltamontes-downloader",
-    "codeIsFolder": true
+    "downloadUrl": "https://www.mediafire.com/file/n583fc0fxsbt1c4/Saltamontes_Downloader_1.3.2.apk/file"
   },
   {
     "name": "Saltamontes_Ghost",
