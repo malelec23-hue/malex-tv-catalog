@@ -120,7 +120,9 @@
     "name": "Film plus",
     "description": "Peliculas y series",
     "code": "4226987",
-    "packageName": "com.dpsteam.filmplus"
+    "downloadUrl": "https://www.mediafire.com/file/dnhy4sfuuq646zs/FilmPlus-v1.4.7-ModByNF-.apk/file",
+    "packageName": "com.dpsteam.filmplus",
+    "updatedAt": "2026-12-14T00:14:28.308Z"
   },
   {
     "name": "Kino TV",
@@ -140,7 +142,9 @@
     "name": "Tizen Tube",
     "description": "Música y videos (YouTube)",
     "code": "6366500",
-    "packageName": "io.gh.reisxd.tizentube.cobalt"
+    "downloadUrl": "https://cobalt.6513006.xyz/",
+    "packageName": "io.gh.reisxd.tizentube.cobalt",
+    "updatedAt": "2026-12-14T00:13:58.527Z"
   },
   {
     "name": "SmarTube",
@@ -171,6 +175,13 @@
     "packageName": "tv.xsports.x1x"
   },
   {
+    "name": "CricZ TV",
+    "description": "Deportes en vivo",
+    "code": "2050415",
+    "downloadUrl": "https://www.mediafire.com/file/5tnmn6v78jjn4dj/CricZ_TV.apk/file",
+    "updatedAt": "2026-12-14T00:11:36.981Z"
+  },
+  {
     "name": "FutvolTotal",
     "description": "fútbol premium, películas y series online",
     "code": "4513461",
@@ -181,7 +192,11 @@
     "name": "Saltamontes Downloader",
     "description": "Descargador de contenido",
     "code": "3571371",
-    "downloadUrl": "https://www.mediafire.com/file/n583fc0fxsbt1c4/Saltamontes_Downloader_1.3.2.apk/file"
+    "downloadUrl": "https://www.mediafire.com/file/n583fc0fxsbt1c4/Saltamontes_Downloader_1.3.2.apk/file",
+    "packageName": "com.saltamontes.downloader",
+    "id": "saltamontes-downloader",
+    "codeIsFolder": true,
+    "updatedAt": "2026-12-13T23:34:12.996Z"
   },
   {
     "name": "Saltamontes_Ghost",
@@ -214,6 +229,8 @@
     "name": "Proton VPN",
     "description": "Herramienta para proteger tu privacidad y seguridad en línea",
     "code": "8642422",
-    "packageName": "ch.protonvpn.android"
+    "downloadUrl": "https://www.mediafire.com/file_premium/eblpess7z7f6shh/ProtonVPN-Tv-ModByNF.apk/file",
+    "packageName": "ch.protonvpn.android",
+    "updatedAt": "2026-12-14T00:13:20.744Z"
   }
 ]
