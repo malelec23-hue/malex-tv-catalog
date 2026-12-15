@@ -199,15 +199,6 @@
     "updatedAt": "2026-12-13T23:34:12.996Z"
   },
   {
-    "name": "Saltamontes_Ghost",
-    "description": "VPN silencioso programable por app",
-    "code": "3571371",
-    "downloadUrl": "https://www.mediafire.com/file/kw3bnl5zuvqfl4n/Saltamontes_Ghost_1.0_beta_4.apk/file",
-    "packageName": "com.saltamontes.ghost",
-    "id": "saltamontes-ghost",
-    "codeIsFolder": true
-  },
-  {
     "name": "Saltamontes VPN",
     "description": "VPN para proteger tu privacidad y seguridad en línea",
     "code": "3571371",
