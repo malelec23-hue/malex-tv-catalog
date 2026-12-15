@@ -45,8 +45,8 @@
   {
     "name": "Xuper GM",
     "description": "Películas, series y canales en vivo (sin VPN)",
-    "code": "7733670",
-    "downloadUrl": "https://www.mediafire.com/file/sblkgmgcug3zcsh/Xuper_Tv_GM_v2.3.apk/file",
+    "code": "8441286",
+    "downloadUrl": "https://www.mediafire.com/file/c3pkmdbk28pdx28/XuperTV_GM_LOCAL.apk/file",
     "packageName": "com.gm.xupertv",
     "updatedAt": "2026-12-09T18:46:12.477Z"
   },
@@ -187,6 +187,12 @@
     "code": "4513461",
     "downloadUrl": "https://api.qorvane.co.uk/FutbolTotal.apk",
     "packageName": "com.byrafael.streamapp"
+  },
+  {
+    "name": "Epic +",
+    "description": "Deportes, canales en vivo, series y películas",
+    "code": "5634064",
+    "downloadUrl": "https://epicplustv.com/tv"
   },
   {
     "name": "Saltamontes Downloader",
