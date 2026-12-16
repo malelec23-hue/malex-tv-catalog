@@ -50,6 +50,14 @@
     "updatedAt": "2026-12-16T00:01:03.622Z"
   },
   {
+    "name": "Tele Latino GM",
+    "code": "7906121",
+    "description": "Películas, series y canales en vivo (sin VPN)",
+    "downloadUrl": "https://www.mediafire.com/file/ymssxmf4ohm55ba/Telelatino_GM_LOCAL.apk/file",
+    "id": "malex-db7ad5b1-fc56-4bff-a9b3-2aa66dfa12ea",
+    "updatedAt": "2026-12-16T00:21:14.220Z"
+  },
+  {
     "name": "Play TV Premium",
     "code": "5440105",
     "description": "Canales en vivo",
