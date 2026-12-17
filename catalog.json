@@ -205,29 +205,31 @@
     "name": "Saltamontes Downloader",
     "code": "3571371",
     "description": "Descargador de contenido",
-    "downloadUrl": "https://www.mediafire.com/file/n583fc0fxsbt1c4/Saltamontes_Downloader_1.3.2.apk/file",
+    "downloadUrl": "https://www.mediafire.com/file/4lgdw9vhyrrqzym/SaltamontesDownloader.apk/file",
     "packageName": "com.saltamontes.downloader",
     "id": "saltamontes-downloader",
     "codeIsFolder": true,
-    "updatedAt": "2026-12-13T23:34:12.996Z"
+    "updatedAt": "2026-12-17T04:11:24.788Z"
   },
   {
     "name": "Saltamontes VPN",
     "code": "3571371",
     "description": "VPN para proteger tu privacidad y seguridad en línea",
-    "downloadUrl": "https://www.mediafire.com/file/auvu0kh2inntl48/Saltamontes_VPN_1.9.3.apk/file",
+    "downloadUrl": "https://www.mediafire.com/file/jk34ydljc34ldex/SaltamontesVPN.apk/file",
     "packageName": "com.saltamontes.app",
     "id": "saltamontes-vpn",
-    "codeIsFolder": true
+    "codeIsFolder": true,
+    "updatedAt": "2026-12-17T04:17:38.345Z"
   },
   {
     "name": "Saltamontes VPN lite",
     "code": "3571371",
     "description": "VPN para proteger tu privacidad y seguridad en línea",
-    "downloadUrl": "https://www.mediafire.com/file/g5p3evauih98iv5/Saltamontes_VPN_Lite_2.0.2.apk/file",
+    "downloadUrl": "https://www.mediafire.com/file/4h6a1as0wamjo7p/SaltamontesVPNLite.apk/file",
     "packageName": "com.saltamonteslite.app",
     "id": "saltamontes-vpn-lite",
-    "codeIsFolder": true
+    "codeIsFolder": true,
+    "updatedAt": "2026-12-17T04:18:11.038Z"
   },
   {
     "name": "Proton VPN",
