@@ -1,10 +1,11 @@
 [
   {
-    "name": "XUPER HYDRA + FLOW",
-    "code": "2151344",
+    "name": "TELELATINO HYDRA + FLOW",
+    "code": "3369888",
     "description": "Peliculas, series y canales en vivo (sin VPN)",
-    "downloadUrl": "https://www.mediafire.com/file/uc7rtovlosg3prd/XuperHydraTL-Flow.apk/file",
-    "packageName": "com.netxxus.vip"
+    "downloadUrl": "https://cdn.netxxus.online/Tele%20Latino%20Hydra%20Flow%20v2.apk",
+    "packageName": "com.netxxus.vip",
+    "updatedAt": "2026-12-18T03:45:51.216Z"
   },
   {
     "name": "XUPER HYDRA TV v5.20",
@@ -238,5 +239,13 @@
     "downloadUrl": "https://www.mediafire.com/file_premium/eblpess7z7f6shh/ProtonVPN-Tv-ModByNF.apk/file",
     "packageName": "ch.protonvpn.android",
     "updatedAt": "2026-12-14T00:13:20.744Z"
+  },
+  {
+    "name": "MagLink Flow TV",
+    "code": "4797798",
+    "description": "Canales en vivo",
+    "downloadUrl": "https://www.mediafire.com/file/0howoeqenlmawu2/MagLink_Flow_TV_3.0.apk/file",
+    "id": "malex-MagLink_Flow_TV",
+    "updatedAt": "2026-12-18T04:09:15.912Z"
   }
 ]
