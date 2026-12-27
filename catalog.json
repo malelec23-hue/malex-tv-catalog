@@ -45,18 +45,26 @@
   },
   {
     "name": "Xuper GM",
-    "code": "8441286",
+    "code": "4182974",
     "description": "Películas, series y canales en vivo (sin VPN)",
-    "downloadUrl": "https://www.mediafire.com/file/c3pkmdbk28pdx28/XuperTV_GM_LOCAL.apk/file",
-    "updatedAt": "2026-12-16T00:01:03.622Z"
+    "downloadUrl": "https://www.mediafire.com/file/9w46fx8ktjd2pi9/XuperTV_GM_v3.2.apk/file",
+    "updatedAt": "2026-12-27T00:04:50.245Z"
   },
   {
     "name": "Tele Latino GM",
-    "code": "7906121",
+    "code": "9679303",
     "description": "Películas, series y canales en vivo (sin VPN)",
-    "downloadUrl": "https://www.mediafire.com/file/ymssxmf4ohm55ba/Telelatino_GM_LOCAL.apk/file",
+    "downloadUrl": "https://www.mediafire.com/file/is9mwvmwaz2aryf/Telelatino_GM_v2.3.apk/file",
     "id": "malex-db7ad5b1-fc56-4bff-a9b3-2aa66dfa12ea",
-    "updatedAt": "2026-12-16T00:21:14.220Z"
+    "updatedAt": "2026-12-27T00:03:27.164Z"
+  },
+  {
+    "name": "YouCine GM",
+    "code": "6187987",
+    "description": "Películas, series y canales en vivo",
+    "downloadUrl": "https://www.mediafire.com/file/5ldhuzeeysxlfor/Youcine_GM_v1.1.apk/file",
+    "id": "malex-YouCineGM",
+    "updatedAt": "2026-12-27T00:07:30.326Z"
   },
   {
     "name": "Play TV Premium",
@@ -106,10 +114,10 @@
   },
   {
     "name": "ModoCine NF",
-    "code": "6959698",
+    "code": "9114171",
     "description": "Películas y series",
-    "downloadUrl": "https://www.mediafire.com/file/bo76n504nl742mw/ModoCine-18.8-ModByNF.apk/file",
-    "packageName": "com.modocine"
+    "downloadUrl": "https://www.mediafire.com/file/5orsajp4g0a23m8/Modocine-19.1-VIP-ModByNF.apk/file",
+    "updatedAt": "2026-12-27T00:12:45.997Z"
   },
   {
     "name": "CLIPBOX (original)",
@@ -120,9 +128,11 @@
   },
   {
     "name": "CineHax",
-    "code": "2811358",
+    "code": "2424659",
     "description": "Series y peliculas",
-    "packageName": "com.cinehax"
+    "downloadUrl": "https://www.mediafire.com/file/roxiuedw8l960sv/Cinehax-19.1-VIP-ModByNF.apk/file",
+    "packageName": "com.cinehax",
+    "updatedAt": "2026-12-27T00:10:30.912Z"
   },
   {
     "name": "Film plus",
@@ -170,10 +180,10 @@
   },
   {
     "name": "AK47",
-    "code": "9885510",
+    "code": "1104046",
     "description": "Deportes en vivo",
-    "downloadUrl": "https://www.mediafire.com/file/h8wuf240gtp11e4/AK47Sports.apk/file",
-    "packageName": "app.aksports.live"
+    "downloadUrl": "https://www.mediafire.com/file/0eunjo7iqa1zirx/AK47_Sports.apk/file",
+    "updatedAt": "2026-12-27T00:13:54.692Z"
   },
   {
     "name": "XSPORT (x1x)",
