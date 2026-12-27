@@ -31,10 +31,11 @@
   },
   {
     "name": "XuperTV NF v4.35.2",
-    "code": "7355526",
-    "description": "Películas, series y canales en vivo (con VPN)",
-    "downloadUrl": "https://www.mediafire.com/file_premium/g6us5j1psblv9gt/Xuper_Tv_NF_4.35.2-Temporal.apk/file",
-    "packageName": "com.android.mgstxNF"
+    "code": "5982606",
+    "description": "Películas, series y canales en vivo",
+    "downloadUrl": "https://www.mediafire.com/file_premium/9iqklq9e06cjk9f/XuperTv-NF-v4.35.2%252BEpic%252B-ModByNF.apk/file",
+    "packageName": "com.android.mgstxNF",
+    "updatedAt": "2026-12-27T00:30:19.608Z"
   },
   {
     "name": "XUPER MOD 5.2.0 Focuz",
@@ -61,7 +62,7 @@
   {
     "name": "YouCine GM",
     "code": "6187987",
-    "description": "Películas, series y canales en vivo",
+    "description": "Películas y series",
     "downloadUrl": "https://www.mediafire.com/file/5ldhuzeeysxlfor/Youcine_GM_v1.1.apk/file",
     "id": "malex-YouCineGM",
     "updatedAt": "2026-12-27T00:07:30.326Z"
@@ -147,7 +148,7 @@
     "code": "7702264",
     "description": "Todo lo que te gusta en un solo lugar",
     "downloadUrl": "https://github.com/kinotvapp/kino-light/releases/latest/download/kino.apk",
-    "updatedAt": "2026-12-12T01:35:14.563Z"
+    "updatedAt": "2026-12-27T00:41:03.609Z"
   },
   {
     "name": "Metrolist",
@@ -257,5 +258,13 @@
     "downloadUrl": "https://www.mediafire.com/file/0howoeqenlmawu2/MagLink_Flow_TV_3.0.apk/file",
     "id": "malex-MagLink_Flow_TV",
     "updatedAt": "2026-12-18T04:09:15.912Z"
+  },
+  {
+    "name": "Bettixplay",
+    "code": "8064548",
+    "description": "Películas y series",
+    "downloadUrl": "https://cinebetix.com/play.apk",
+    "id": "malex-Bettixplay",
+    "updatedAt": "2026-12-27T01:10:28.517Z"
   }
 ]
