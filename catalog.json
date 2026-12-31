@@ -2,10 +2,24 @@
   {
     "name": "TELELATINO HYDRA + FLOW",
     "code": "3369888",
-    "description": "Peliculas, series y canales en vivo (sin VPN)",
+    "description": "Películas, series y canales en vivo (sin VPN)",
     "downloadUrl": "https://cdn.netxxus.online/Tele%20Latino%20Hydra%20Flow%20v2.apk",
     "packageName": "com.netxxus.vip",
     "updatedAt": "2026-12-18T03:45:51.216Z"
+  },
+  {
+    "name": "TELE LATINO NF VIP",
+    "code": "2690371",
+    "description": "Películas, series y canales en vivo (sin VPN)",
+    "id": "malex-TeleLatinoNFvip",
+    "updatedAt": "2026-12-31T04:18:32.877Z"
+  },
+  {
+    "name": "Netxxus Plus+",
+    "code": "7508768",
+    "description": "Películas, series y canales en vivo",
+    "id": "malex-NetxxusPlus",
+    "updatedAt": "2026-12-31T04:10:19.080Z"
   },
   {
     "name": "XUPER HYDRA TV v5.20",
@@ -49,24 +63,23 @@
     "name": "Xuper GM",
     "code": "2767646",
     "description": "Películas, series y canales en vivo (sin VPN)",
-    "downloadUrl": "https://www.mediafire.com/file/g3lv537cqpudjgj/XuperTV_GM_1.00.apk/file",
-    "updatedAt": "2026-12-30T15:57:43.070Z"
+    "id": "malex-XuperGM",
+    "updatedAt": "2026-12-31T04:30:27.760Z"
   },
   {
     "name": "Tele Latino GM",
     "code": "5533897",
     "description": "Películas, series y canales en vivo (sin VPN)",
-    "downloadUrl": "https://www.mediafire.com/file/j5mrf4vy3ydjsko/Telelatino_GM_1.00.apk/file",
+    "downloadUrl": "https://www.mediafire.com/file/fmywwtoy2c68l3g/Telelatino_GM_1.01.apk/file",
     "id": "malex-db7ad5b1-fc56-4bff-a9b3-2aa66dfa12ea",
-    "updatedAt": "2026-12-30T15:56:44.225Z"
+    "updatedAt": "2026-12-31T04:30:05.749Z"
   },
   {
     "name": "YouCine GM",
     "code": "6392455",
     "description": "Películas y series",
-    "downloadUrl": "https://www.mediafire.com/file/cudw8ia1ey0k2c2/Youcine_GM_1.00.apk/file",
     "id": "malex-YouCineGM",
-    "updatedAt": "2026-12-30T15:58:58.183Z"
+    "updatedAt": "2026-12-31T04:32:01.196Z"
   },
   {
     "name": "Play TV Premium",
@@ -89,10 +102,10 @@
   },
   {
     "name": "GOPLUSTV VIP v4.7.0",
-    "code": "8700760",
+    "code": "7203238",
     "description": "Películas, series y canales en vivo",
-    "downloadUrl": "https://www.mediafire.com/file/4rig6xg2d0vj4wi/GoPlusTV+-4.7.0-Vip-ModByNF.apk/file",
-    "updatedAt": "2026-12-12T01:30:32.617Z"
+    "id": "GOPLUSTV-NF",
+    "updatedAt": "2026-12-31T04:20:30.375Z"
   },
   {
     "name": "KAWAI ANIME",
